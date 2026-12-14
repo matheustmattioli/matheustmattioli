@@ -27,7 +27,7 @@ with a focus on **Medical Visual Question Answering (Med-VQA)** and **parameter-
 Before the Master's, I did my BSc in Computer Science at UFSCar, where I had a FAPESP undergraduate research scholarship
 on heuristics for vehicle routing problems. After that, I worked as a software engineer at Magalu Cloud.
 
-**Research interests:** computer vision · vision-language models · parameter-efficient adaptation · medical imaging · combinatorial optimization
+**Research interests:** computer vision · vision-language models · parameter-efficient adaptation · medical imaging · domain generalization · graphs and graph neural networks
 
 ## Highlights
 
@@ -60,9 +60,11 @@ on heuristics for vehicle routing problems. After that, I worked as a software e
 ## Education
 
 - **MSc in Computer Science**, Federal University of São Carlos (UFSCar) — *2025 – present*<br>
-  Thesis topic: lightweight deep learning models for Medical Visual Question Answering · Advisor: Prof. Jurandy Almeida · FAPESP scholarship
+  Thesis topic: lightweight deep learning models for Medical Visual Question Answering · Advisor: Prof. Jurandy Almeida ·
+  [FAPESP scholarship 2025/24680-8](https://bv.fapesp.br/pt/bolsas/238961/explorando-modelos-de-aprendizado-profundo-leves-para-a-tarefa-de-resposta-a-perguntas-visuais-medic/)
 - **BSc in Computer Science**, Federal University of São Carlos (UFSCar) — *2019 – 2023*<br>
-  Undergraduate research (FAPESP scholarship, 2020 – 2023) on heuristics for vehicle routing problems
+  Undergraduate research on heuristics for vehicle routing problems ·
+  [FAPESP scholarship 2020/06103-0](https://bv.fapesp.br/pt/bolsas/192623/heuristicas-e-meta-heuristicas-para-problemas-de-roteamento-de-veiculos/) (2020 – 2023)
 
 ## Experience
 
