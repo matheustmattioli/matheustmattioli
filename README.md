@@ -96,6 +96,6 @@ on heuristics for vehicle routing problems. After that, I worked as a software e
   and I enjoy mechanical keyboards, brewing coffee at home and playing games.
 </p>
 <p align="center">
-  <img src="zatanna-hello-dark.gif" alt="hello" width="280">
+  <img src="zani-hands-up.gif" alt="hello" width="280">
 </p>
 </details>
